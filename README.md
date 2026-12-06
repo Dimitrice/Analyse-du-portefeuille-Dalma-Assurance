@@ -59,8 +59,11 @@ Projet académique de *Business Intelligence* et d'analyse actuarielle sur **Pow
 
 ## Structure du Projet
 
+## Structure du Projet
+
 ```text
-├── Analyse_portefeuille_Dalma_Dimitrice&Michelle.pbix  # Rapport et modèle Power BI
-├── screenshots/                                        # Captures d'écran du tableau de bord
-├── .gitignore                                        
-└── README.md                                           # Documentation du projet
+├── 1-2.png                                  # Capture d'écran du tableau de bord Power BI (page 1/2)
+├── 2-2.png                                  # Capture d'écran du tableau de bord Power BI (page 2/2)
+├── Powerpoint_Dalma.pptx                    # Présentation du projet et de l'analyse du portefeuille
+├── Synthese_travail_pratique_Dalma.docx     # Synthèse détaillée (Power Query, modèle en étoile, mesures DAX)
+└── README.md                                # Documentation complète du projet
